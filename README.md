@@ -5,6 +5,6 @@ GIMP script-fu utilities
 1. copy the scripts in your personal script folder.
     | OS      | Script Folder |
     | ------- | --- |
-    | Windows | `%AppData%/GIMP/2.10/scripts` |
-    | Linux   | `~/.config/GIMP/2.10/scripts` |
-1. on GIMP, select `Filters` / `Script-Fu` / `Refresh Scripts`
+    | Windows | `%AppData%/GIMP/3.0/scripts` |
+    | Linux   | `~/.config/GIMP/3.0/scripts` |
+1. reboot GIMP
