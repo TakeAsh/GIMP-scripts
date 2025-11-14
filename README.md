@@ -8,3 +8,6 @@ GIMP script-fu utilities
     | Windows | `%AppData%/GIMP/3.0/scripts` |
     | Linux   | `~/.config/GIMP/3.0/scripts` |
 1. reboot GIMP
+
+## Mebukichi
+- utilities for `めぶきち` in [MebukiChannel](https://github.com/TakeAsh/MebukiChannel)
